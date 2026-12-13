@@ -9,6 +9,8 @@ on:
 env:
   # renovate: datasource=github-releases depName=gohugoio/hugo
   HUGO_VERSION: 0.171.1
+  # renovate: datasource=github-releases depName=sass/dart-sass
+  DART_SASS_VERSION: 1.108.1
 
 jobs:
   publish:
@@ -28,6 +30,7 @@ jobs:
         uses: peaceiris/actions-hugo@d1c81a15d4e6dca7086a17b9c2565cb70fd576bf # v3.3.0
         with:
           hugo-version: ${{ env.HUGO_VERSION }}
+          dart-sass-version: ${{ env.DART_SASS_VERSION }}
 
       - name: Tweak hugo.toml
         run: |
