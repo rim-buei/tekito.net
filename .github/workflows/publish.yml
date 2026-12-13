@@ -28,7 +28,6 @@ jobs:
         uses: peaceiris/actions-hugo@d1c81a15d4e6dca7086a17b9c2565cb70fd576bf # v3.3.0
         with:
           hugo-version: ${{ env.HUGO_VERSION }}
-          extended: true
 
       - name: Tweak hugo.toml
         run: |
