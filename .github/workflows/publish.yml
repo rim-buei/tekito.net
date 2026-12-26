@@ -10,7 +10,7 @@ env:
   # renovate: datasource=github-releases depName=gohugoio/hugo
   HUGO_VERSION: 0.172.4
   # renovate: datasource=github-releases depName=sass/dart-sass
-  DART_SASS_VERSION: 2.1.0
+  DART_SASS_VERSION: 2.2.0
 
 jobs:
   publish:
